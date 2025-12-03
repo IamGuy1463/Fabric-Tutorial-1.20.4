@@ -18,12 +18,12 @@
 		"main": [
 			"net.guy.tutorialmod.TutorialMod"
 		],
+        "client": [
+          "net.guy.tutorialmod.TutorialModClient"
+        ],
 		"fabric-datagen": [
 			"net.guy.tutorialmod.TutorialModDataGenerator"
-		],
-      "client": [
-        "net.guy.tutorialmod.TutorialModClient"
-      ]
+        ]
 	},
 	"mixins": [
 		"tutorialmod.mixins.json"

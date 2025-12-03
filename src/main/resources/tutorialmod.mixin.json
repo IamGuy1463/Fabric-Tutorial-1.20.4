@@ -1,0 +1,11 @@
+{
+  "required": true,
+  "package": "net.guy.tutorialmod.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "client": [
+    "LightmapMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
